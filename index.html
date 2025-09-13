@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Abhaya+Libre:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://cdn.boxicons.com/fonts/basic/boxicons.min.css" rel="stylesheet">
+
+    <title>Document</title>
+</head>
+<body>
+    <div class="background-img">
+    <div class="head">
+        <header>
+            <div class="logo">
+                <h1>luxury</h1>
+                <p>Hotels</p>
+            </div>
+            <div class="logo-x">
+                <h1>luxury</h1>
+                <p>Hotels</p>
+            </div>
+            <nav>
+                <a href="#" class="nav-link">Home</a>
+                <a href="#" class="nav-link">Facilities</a>
+                <a href="#" class="nav-link">Rooms</a>
+                <a href="#" class="nav-link">Contact Us</a>
+                <a href="" id="close"><i class='bxr bx-x'></i></a>
+            </nav>
+          <div class="head-btn">
+              <a href="" id="open"><i class='bxr bx-menu'></i></a>
+              
+          </div>
+        </header>
+    </div>
+
+    <section class="body-content">
+             <div class="text-display">
+                    <p class="Welco">
+                        Welcome to
+                    </p>
+                    <p class="lux">
+                        Luxury
+                    </p>
+                    <p class="hot">
+                        Hotels
+                    </p>
+                    <p class="detail">
+                        Book your stay and enjoy Luxury <br>
+                        redefined at the most affordable rates.
+                    </p>
+                </div>
+
+                <div class="btn">
+                    <a href=""><i class='bxr  bx-calendar-alt'  ></i> Book Now</a>
+                </div>
+                                <!-- Place "Scroll" inside a <span> after the icon -->
+                <div class="scroll-btn">
+                    <a href="#">
+                        <i class='bx bxs-chevron-down-circle'></i>
+                        <span>Scroll</span>
+                    </a>
+                </div>
+
+                  <div class="content-text">
+                  <h1>FACILITIES</h1>
+                  <p>
+                      We want your stay at our lush hotel to be truly unforgettable. That is why we give special attention to all of your needs so 
+                      that we can ensure an experience quite unique. Luxury hotels offers the perfect setting with stunning views for leisure
+                      and our modern luxury resort facilities will help you enjoy the best of all.
+                  </p>
+              </div>
+               <footer>
+        <h1>Footer</h1>
+    </footer>
+    </section>
+    </div>
+  
+    
+    <script src="script.js"></script>
+    <script>
+      // Fade-in logo
+      window.addEventListener('DOMContentLoaded', () => {
+        document.querySelector('.logo').classList.add('fade-in');
+        // Fade-up nav links with stagger
+        document.querySelectorAll('nav .nav-link, nav #close').forEach((el, i) => {
+          setTimeout(() => {
+            el.classList.add('fade-up');
+          }, 200 + i * 120);
+        });
+        // Fade-left text-display lines with stagger
+        document.querySelectorAll('.text-display p').forEach((el, i) => {
+          setTimeout(() => {
+            el.classList.add('fade-left');
+          }, 600 + i * 180);
+        });
+        // Fade-up Book Now button
+        setTimeout(() => {
+          document.querySelector('.btn').classList.add('fade-up');
+        }, 1400);
+        // Fade-in Scroll button
+        setTimeout(() => {
+          document.querySelector('.scroll-btn').classList.add('fade-in');
+        }, 1700);
+      });
+    </script>
+</body>
+</html>

@@ -1,0 +1,360 @@
+"<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Abhaya+Libre:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://cdn.boxicons.com/fonts/basic/boxicons.min.css" rel="stylesheet">
+
+    <title>Document</title>
+</head>
+<body>
+    <div class="background-img">
+    <div class="head">
+        <header>
+            <div class="logo">
+                <h1>luxury</h1>
+                <p>Hotels</p>
+            </div>
+            <div class="logo-x">
+                <h1>luxury</h1>
+                <p>Hotels</p>
+            </div>
+            <nav>
+                <a href="#" class="nav-link">Home</a>
+                <a href="#" class="nav-link">Facilities</a>
+                <a href="#" class="nav-link">Rooms</a>
+                <a href="#" class="nav-link">Contact Us</a>
+                <a href="" id="close"><i class='bxr bx-x'></i></a>
+            </nav>
+          <div class="head-btn">
+              <a href="" id="open"><i class='bxr bx-menu'></i></a>
+              
+          </div>
+        </header>
+    </div>
+
+    <section class="body-content">
+             <div class="text-display">
+                    <p class="Welco">
+                        Welcome to
+                    </p>
+                    <p class="lux">
+                        Luxury
+                    </p>
+                    <p class="hot">
+                        Hotels
+                    </p>
+                    <p class="detail">
+                        Book your stay and enjoy Luxury <br>
+                        redefined at the most affordable rates.
+                    </p>
+                </div>
+
+                <div class="btn">
+                    <a href=""><i class='bxr  bx-calendar-alt'  ></i> Book Now</a>
+                </div>
+                                <!-- Place "Scroll" inside a <span> after the icon -->
+                <div class="scroll-btn">
+                    <a href="#">
+                        <i class='bx bxs-chevron-down-circle'></i>
+                        <span>Scroll</span>
+                    </a>
+                </div>
+    </section>
+    </div>
+    <footer>
+        <h1>Footer</h1>
+    </footer>
+    
+    <script src="script.js"></script>
+</body>
+</html>" , "* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  width: 100%;
+  height: auto;
+  font-family: 'Montserrat', sans-serif;
+}
+.background-img {
+  height: 100vh;
+  background: url(img/319e44bee7b59058386ca23a953de4236b46987c.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+
+}
+
+/* Header styles */
+.head header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 24px 120px;
+  background: transparent;
+}
+.logo {
+      background: #E0B973;
+      position: absolute;
+      padding: 40px;
+      text-align: center;
+      text-transform: uppercase;
+      border-radius: 0 0 50px 50px;
+      font-family: 'Abhaya Libre', serif;
+}
+
+
+.logo-x {
+    opacity: 0;
+}
+.logo h1 {
+  font-family: 'Abhaya Libre', serif;
+  font-size: 2rem;
+  color: #14274A;
+  margin-bottom: 0;
+  letter-spacing: 2px;
+}
+
+.logo p {
+  font-size: 1rem;
+  color: #14274A;
+  margin-top: -8px;
+  letter-spacing: 2px;
+}
+
+nav {
+  display: flex;
+  gap: 60px;
+}
+
+.nav-link {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 1rem;
+  position: relative;
+  transition: color 0.2s;
+  letter-spacing: 1px;
+}
+
+.nav-link::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: -3px;
+  width: 0;
+  height: 2px;
+  background: #E0B973;
+  transition: width 0.3s cubic-bezier(0.4,0,0.2,1);
+}
+
+.nav-link:hover {
+  color: #E0B973;
+}
+
+.nav-link:hover::after {
+  width: 100%;
+}
+
+.head-btn {
+  display: none;
+}
+
+#open, #close {
+  font-size: 2rem;
+  color: #fff;
+  cursor: pointer;
+  display: none;
+}
+
+
+.body-content {
+    height: 100%;
+}
+.text-display {
+    color: #fff;
+    padding:90px 0px 50px 120px;
+}
+.text-display .Welco{ 
+   font-family: 'Montserrat', sans-serif;
+   text-transform: uppercase;
+}
+.text-display .lux{ 
+     font-family: 'Abhaya Libre', serif;
+   font-weight: 700;
+   font-size: 5rem;
+   text-transform: uppercase;
+   letter-spacing: 10px;
+}
+
+.text-display .hot{ 
+   font-family: 'Abhaya Libre', serif;
+   font-weight: 700;
+   font-size: 2rem;
+   text-transform: uppercase;
+   margin-top: -20px;
+   letter-spacing: 10px;
+}
+.text-display .detail {
+     font-family: 'Montserrat', sans-serif;
+     font-size: 16px;
+}
+
+.btn {
+    text-align: center;
+    padding: 20px;
+}
+.btn a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 10px 20px;
+    background: #E0B973;
+    text-decoration: none;
+    font-family: 'Montserrat', sans-serif;
+    text-transform: uppercase;
+    font-weight: 600;
+    color: #fff;
+    text-shadow: 1px 0 0 rgba(0,0,0,.6);
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+.btn a:hover {
+    background: #cfa24c;
+}
+.bxr {
+    font-size: 1.5rem;
+    /* background: red;  Remove this unless you want a red icon background */
+}
+.scroll-btn {
+    text-align: center;
+    margin-top: -5px;
+}
+.scroll-btn a {
+    text-decoration: none;
+    color: #fff;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 600;
+    display: flex;
+    flex-direction: column;
+}
+
+.scroll-btn a .bx {
+    font-size: 2.5rem;
+    margin-top: 20px;
+    animation: float-bounce 2s ease-in-out infinite;
+}
+
+.scroll-btn a span {
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.3s;
+}
+
+.scroll-btn a .bx:hover + span,
+.scroll-btn a:hover span {
+    opacity: 1;
+    visibility: visible;
+}
+
+@keyframes float-bounce {
+    0%   { transform: translateY(0); }
+    50%  { transform: translateY(-15px); }
+    100% { transform: translateY(0); }
+}
+
+
+/* Responsive styles */
+@media (max-width: 900px) {
+  .head header {
+    padding: 16px 20px;
+  }
+  nav {
+    gap: 16px;
+  }
+}
+
+@media (max-width: 700px) {
+  nav {
+    position: fixed;
+    top: 0;
+    right: -100%;
+    height: 100vh;
+    width: 220px;
+    background: rgba(0,0,0,.7);
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 80px 24px 24px 24px;
+    gap: 24px;
+    transition: right 0.3s;
+    z-index: 100;
+  }
+
+  nav.active {
+    right: 0;
+  }
+
+  .head-btn {
+    display: block;
+  }
+
+  #open {
+    display: inline-block;
+  }
+
+  nav.active #close {
+    display: inline-block;
+    position: absolute;
+    top: 24px;
+    right: 24px;
+    font-size: 2rem;
+    color: #fff;
+    cursor: pointer;
+  }
+}
+
+/* Hide menu icon when nav is open */
+@media (max-width: 700px) {
+  .head-btn.hide {
+    display: none;
+  }
+}
+
+footer {
+    background: rgb(19, 19, 15);
+    height: 20vh;
+    color: #fff;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+" , "const openBtn = document.getElementById('open');
+const closeBtn = document.getElementById('close');
+const nav = document.querySelector('nav');
+const headBtn = document.querySelector('.head-btn');
+
+openBtn.addEventListener('click', function(e) {
+  e.preventDefault();
+  nav.classList.add('active');
+  headBtn.classList.add('hide');
+});
+
+closeBtn.addEventListener('click', function(e) {
+  e.preventDefault();
+  nav.classList.remove('active');
+  headBtn.classList.remove('hide');
+});" 
+
+i want you to add animation, opening animation first animate 
